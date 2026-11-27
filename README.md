@@ -19,6 +19,7 @@ Algunas características de este proyecto que lo diferencia sobre cualquier otro
 [![Atlas](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/DereckHasbani.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Atlas%20K2.svg)
 [![Avalanche](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Avalanche.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Avalanche.svg)
 [![Black Hawk](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Black%20Hawk.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Black%20Hawk.svg)
+[![Cadaver](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Cadaver.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Cadaver.svg)
 [![Catapult](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Catapult.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Catapult.svg)
 [![Centurion](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Centurion.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Centurion.svg)
 [![Centurion Gladiator](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Centurion%20Gladiator.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Centurion%20Gladiator.svg)
