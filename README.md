@@ -27,6 +27,7 @@ Algunas características de este proyecto que lo diferencia sobre cualquier otro
 [![Crimson Hawk 4](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Crimson%20Hawk%204.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Crimson%20Hawk%204.svg)
 [![Cygnus](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Cygnus.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Cygnus.svg)
 [![Dire Wolf](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Dire%20Wolf.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Dire%20Wolf.svg)
+[![Eisenfaust](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Eisenfaust.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Eisenfaust.svg)
 [![Firestarter](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Firestarter.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Firestarter.svg)
 [![Hatchetman 5D](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Hatchetman%205D.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Hatchetman%205D.svg)
 [![Hellion](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Hellion.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Hellion.svg)
