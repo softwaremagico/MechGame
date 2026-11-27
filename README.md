@@ -138,3 +138,38 @@ Y la ficha simplificada para vehículos es:
 ![Tokugawa Sheet](https://github.com/softwaremagico/MechGame/blob/main/PNG/Tokugawa%20Tank.png)
 
 Evidentemente, aunque algunos campos son intuitivos, para poder entender la ficha al completo es necesario leer el [Reglamento](https://github.com/softwaremagico/MechGame/blob/main/Rules/Reglamento.pdf). La fuente utilizada para la ficha es [Robotech](https://fontsgeek.com/robotech-font), por lo que deberás descargarla para poder ver la ficha de forma correcta. 
+
+## Agentes de OpenCode
+
+El proyecto incluye agentes reutilizables para [OpenCode](https://opencode.ai/) en [`.opencode/agents/`](.opencode/agents/). Para utilizarlos, abre el repositorio con OpenCode y pide al asistente que use el agente correspondiente:
+
+- **`fichas-mech`**: investiga un BattleMech y crea su ficha SVG en `Mechs/`.
+- **`fichas-vehiculo`**: investiga un vehículo y crea su ficha SVG en `Vehicles/`.
+- **`reglas`**: incorpora una regla al reglamento LyX y crea o reutiliza su icono cuando sea necesario.
+
+Para crear una ficha, proporciona el nombre de la unidad o un enlace a su página de Sarna, la variante si procede y la ruta de su dibujo SVG. Si no indicas un dibujo, el agente buscará uno existente en la carpeta `Drawings/` correspondiente.
+
+Por ejemplo:
+
+```text
+Usa el agente fichas-mech para crear la ficha del Eisenfaust EFT-7X.
+La fuente es https://www.sarna.net/wiki/Eisenfaust_(BattleMech)
+y el dibujo está en Mechs/Drawings/Eisenfaust.svg.
+```
+
+```text
+Usa el agente fichas-vehiculo para crear la ficha del Condor Heavy Hover Tank.
+Busca sus características en Sarna y usa el dibujo Vehicles/Drawings/Condor Tank.svg.
+Si hay varias variantes, pregúntame cuál quiero antes de crear la ficha.
+```
+
+Para añadir una regla, describe su efecto y cuándo se aplica. Por ejemplo:
+
+```text
+Usa el agente reglas para añadir una definición del icono de puño.
+Indica que el mech dispone de un ataque de puño aunque este no aparezca
+entre sus armas, y muestra la ficha del arma con sus características.
+Reutiliza su icono si existe o crea uno acorde con los demás.
+```
+
+Estos ejemplos ilustran cómo formular una petición; algunas fichas y reglas ya existen, por lo que el agente deberá revisarlas antes de modificarlas. Los agentes de fichas consultan las plantillas y ejemplos del proyecto; pueden pedir aclaraciones cuando falten datos o una conversión sea ambigua. El agente de reglas modifica `Rules/Reglamento.lyx`, pero no actualiza el PDF salvo que se solicite. Para comprobar los resultados visualmente es útil tener instalado Inkscape; para validar el reglamento, LyX.

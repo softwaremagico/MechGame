@@ -6485,6 +6485,45 @@ Otros
 
 \begin_layout Subsubsection*
 \begin_inset Graphics
+	filename ../Sheet/icons/fist.svg
+
+\end_inset
+
+Puño
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Puño
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este símbolo indica que el mech incluye un ataque de puño,
+ aunque no aparezca entre las armas de su ficha.
+ Se utiliza como un arma de combate cuerpo a cuerpo,
+ con las características indicadas en la ficha del puño:
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Graphics
+	filename ../Sheet/Weapons/Fist.svg
+	scale 60
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection*
+\begin_inset Graphics
 	filename ../Sheet/icons/command.svg
 
 \end_inset
