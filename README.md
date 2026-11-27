@@ -30,6 +30,7 @@ Algunas características de este proyecto que lo diferencia sobre cualquier otro
 [![Dire Wolf](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Dire%20Wolf.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Dire%20Wolf.svg)
 [![Eisenfaust](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Eisenfaust.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Eisenfaust.svg)
 [![Firestarter](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Firestarter.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Firestarter.svg)
+<a href="https://github.com/softwaremagico/MechGame/blob/main/Mechs/Griffin%206S2.svg"><img src="https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Griffin%2062s.svg" alt="Griffin 6S2" height="198"></a>
 [![Hatchetman 5D](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Hatchetman%205D.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Hatchetman%205D.svg)
 [![Hellion](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Hellion.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Hellion.svg)
 [![Hellstar](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Drawings/Hellstar.svg)](https://github.com/softwaremagico/MechGame/blob/main/Mechs/Hellstar.svg)
